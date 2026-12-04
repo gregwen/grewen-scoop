@@ -1,5 +1,5 @@
 {
-    "version": "1.100.59",
+    "version": "1.100.62",
     "description": "Brave. Secure, Fast & Private Web Browser with Adblocker",
     "homepage": "https://brave.com",
     "license": {
@@ -10,11 +10,11 @@
     "architecture": {
         "64bit": {
             "url": "https://brave-browser-downloads.s3.brave.com/latest/brave_installer-x64.exe#/dl.7z",
-            "hash": "15a577ca07441287402f7eeaf58c9c53145ffe71c0349487e2dd962f4f1b18a8"
+            "hash": "69b8a82578041381cb27826ed52825cd01b61d2fc90817aca65696090c408be0"
         },
         "32bit": {
             "url": "https://brave-browser-downloads.s3.brave.com/latest/brave_installer-ia32.exe#/dl.7z",
-            "hash": "b09c5d76de9c90bfe1780c311aea994e4374b4e176909a75cc458be21cdabd5f"
+            "hash": "1b2824509100b681c289a0bae98b634e60734d6662ceb53e37d9319c1755522c"
         }
     },
     "pre_install": "Expand-7zipArchive \"$dir\\chrome.7z\" -ExtractDir 'Chrome-bin' -Removal",
